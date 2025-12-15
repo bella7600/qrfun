@@ -1,0 +1,39 @@
+.tag_menu_con .active {
+    border: 0px solid #FFA600;
+    font-weight: bold;
+    color: #fff !important;
+    background: #FFA600;
+}
+.tag_menu_con ul li a {
+    display: block;
+    padding: 10px 25px;
+    background: #fff;
+    color: #999;
+    margin: 15px;
+    border-radius: 25px;
+    border: 1px solid #c8c8c8;
+}
+.active {
+    color: #FFA600 !important;
+    font-weight: bold;
+}
+input, textarea, button, select, a {
+    color: inherit !important;
+    text-decoration: none !important;
+}
+a {
+    text-decoration: none;
+    color: #666;
+}
+.tag_menu_con {
+    text-align: center;
+    margin-top: 25px;
+}
+.tag_menu_con ul {
+    list-style-type: none;
+    display: inline-block;
+}
+
+.tag_menu_con ul li {
+    float: left;
+}
